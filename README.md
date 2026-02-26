@@ -185,3 +185,7 @@ This project qualifies for:
 ## 📄 License
 
 MIT
+
+## Contributing
+
+Contributions welcome!
